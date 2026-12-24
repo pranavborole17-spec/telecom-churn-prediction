@@ -52,11 +52,7 @@ Single train/test split, default hyperparameters, balanced (likely sampled) clas
 
 ## Credits & disclosure
 
-- Course tutorial notebook: GCI World 2026 Final Assignment Tutorial.
 - XGBoost: Chen & Guestrin (2016), *XGBoost: A Scalable Tree Boosting System*, KDD.
 - Market figures used in the original slides (GSMA, McKinsey, Deloitte, Bain) should be re-verified before reuse.
 - Generative AI (Claude, Anthropic) assisted with code and documentation.
 
-## License
-
-MIT (add a `LICENSE` file).
