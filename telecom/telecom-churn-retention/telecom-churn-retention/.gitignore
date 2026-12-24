@@ -1,0 +1,13 @@
+# Data is private course/client data: never commit it
+data/
+*.csv
+*.parquet
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Models / outputs you may not want in git
+*.pkl
+*.joblib
+.DS_Store
