@@ -77,13 +77,3 @@ Hugging Face is best known for NLP but works for tabular ML too.
 | Uplift / causal | Criteo uplift dataset |
 | NLP | classify customer-care messages with a Hugging Face transformer |
 | MLOps | Dockerise the pipeline, add tests and GitHub Actions, track experiments with MLflow |
-
-## Step 8: Interview readiness checklist
-
-- [ ] I can explain every row of the pipeline without notes.
-- [ ] I know the real metrics and can reconcile them with the slides.
-- [ ] I can derive precision/recall from a confusion matrix by hand.
-- [ ] I can explain XGBoost in 60 seconds.
-- [ ] I can name five limitations and the fix for each.
-- [ ] I can explain why the ROI is a projection and how a pilot would validate it.
-- [ ] I have one improved result (v2) with before/after numbers.
