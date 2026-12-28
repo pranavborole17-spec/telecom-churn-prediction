@@ -1,8 +1,6 @@
 # Roadmap: from assignment to portfolio project
 
-Work in order. Each step has a "done when" check.
-
-## Step 1: Fix the facts (1–2 hours)
+## Step 1: Fix the facts
 
 1. Re-run the notebook top to bottom (Restart & Run All) and also `python src/churn_pipeline.py`.
 2. Write down the true numbers from `reports/metrics.json`.
@@ -10,9 +8,9 @@ Work in order. Each step has a "done when" check.
 
 **Done when:** every number in your docs can be traced to a cell output or `metrics.json`.
 
-## Step 2: Documentation (Notion + repo)
+## Step 2: Documentation
 
-1. Create a Notion page, "Telecom Churn: Project Guide". Import `docs/PROJECT_GUIDE.md` (Notion: ⋯ → Import → Markdown).
+1. Create a Notion page, "Telecom Churn: Project Guide". Import `docs/PROJECT_GUIDE.md`.
 
 ## Step 3: GitHub
 
@@ -35,7 +33,7 @@ Before pushing, check:
 
 Workflow with your friend: protected `main`, feature branches (`feat/cv-tuning`), pull requests with before/after metrics, GitHub Issues from the improvement table in the guide §10.
 
-## Step 4: Improve the model (turns a class assignment into a real project)
+## Step 4: Improve the model
 
 Create one issue/PR per item and record metrics each time:
 
